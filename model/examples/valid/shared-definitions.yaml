@@ -1,0 +1,24 @@
+id: 019a4f3c-8b2e-7c41-9d3a-5f6e7a8b9c0e
+jurisdiction: CA-QC
+actor: 7f3a9c2e-agent-0042
+ruleVersion: 1.2.0
+digest: 2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae
+holiday: "--06-24"
+language: fr-CA
+visibility: parties
+sources:
+  - id: example-act
+    title: Example Act on Building Permits
+    url: https://example.org/acts/building-permits
+    version: "2026"
+    date: "2026-01-01"
+    archive: https://web.archive.org/web/20260101000000/https://example.org/acts/building-permits
+    verification: read
+  - id: example-order
+    title: Example Order on Fees
+    verification: to-be-verified
+legalBasis:
+  uri: https://example.org/acts/building-permits#s12
+  citation: Example Act, s. 12
+  otherLanguageUris: [https://example.org/lois/permis-de-construire#a12]
+value: {amount: "12.50", currency: CAD}

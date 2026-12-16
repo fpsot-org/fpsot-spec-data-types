@@ -14,6 +14,7 @@
 - [Identifiers](spec/en/identifiers.adoc): DAT-060 to DAT-067.
 - [Booleans and code values](spec/en/codes.adoc): DAT-070 to DAT-073.
 - [Coordinates](spec/en/geography.adoc): DAT-080 to DAT-082.
+- [Shared definitions](spec/en/shared-definitions.adoc): DAT-090 to DAT-098; jurisdiction codes, opaque identifiers, version numbers, digests, days of the year, language tags, profile sources, legal sources.
 
 ## Model
 

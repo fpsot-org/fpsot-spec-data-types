@@ -6,6 +6,15 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+### Added
+
+- Shared definitions DAT-090 to DAT-098, on a new page in English and French: one home for the small types, code lists and classes that several FPSOT models copied until now. DAT-090 asks each model to import them and to keep no copy of its own.
+- The model `model/data-types.yaml`, now version 0.2.0, adds the types `JurisdictionCode`, `OpaqueId`, `SemanticVersion`, `Sha256Digest`, `MonthDay` and `LanguageTag`, the enumerations `Verification` and `VisibilityClass`, and the classes `Any`, `ProfileSource` and `LegalSource`. The patterns and values are those of the copies in the registry, decisions, fees, applications, case and data models specifications.
+- `ProfileSource` takes the registry shape, with `version` optional. Where the copies differed, it takes the least restrictive form: `url` is optional, as in the fees copy (the registry and applications copies required it), and `date` is any non-empty string, as in the registry copy (the fees and applications copies required a calendar date).
+- `LegalSource` joins the two copies: `uri` is required, `citation` (registry) and `otherLanguageUris` (decisions) are optional.
+- `VisibilityClass` carries the four codes of REG-070, which still defines them.
+- One valid example uses every shared definition, and nine broken copies each fail on one of them.
+
 ## [0.1.2] - 2026-11-07
 
 ### Fixed
@@ -40,6 +49,7 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - Comparison data for eight topics, with Canada and Québec rows.
 - How-to guide on modelling a record with these types.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-data-types/releases/tag/v0.1.0

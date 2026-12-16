@@ -22,4 +22,6 @@ include::codes.adoc[leveloffset=+1]
 
 include::geography.adoc[leveloffset=+1]
 
+include::shared-definitions.adoc[leveloffset=+1]
+
 include::glossary.adoc[leveloffset=+1]

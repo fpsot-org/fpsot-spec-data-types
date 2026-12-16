@@ -7,7 +7,7 @@ Elle porte aussi sur les nombres, l’argent, les identifiants, les valeurs de c
 Chaque type a une seule forme {abbr-json-first} et un seul type LinkML.
 Deux systèmes qui la suivent lisent alors les données l’un de l’autre sans table de conversion.
 
-Les règles comportent neuf parties.
+Les règles comportent dix parties.
 
 * Le xref:text.adoc[texte] : le codage des caractères et la forme du texte multilingue.
 * Les xref:dates.adoc[dates et heures] : la forme des instants, des dates, des heures locales et des heures du jour.
@@ -18,6 +18,7 @@ Les règles comportent neuf parties.
 * Les xref:identifiers.adoc[identifiants] : la forme des nouveaux identifiants et la conservation de ceux d’autres organismes.
 * Les xref:codes.adoc[booléens et valeurs de code] : la forme des valeurs oui ou non et des valeurs tirées d’une liste fixe.
 * Les xref:geography.adoc[coordonnées] : la forme des points et des formes géométriques sur la Terre.
+* Les xref:shared-definitions.adoc[définitions communes] : un seul emplacement pour les types, listes de codes et classes que partagent les modèles.
 
 == Spécifications liées
 
@@ -60,4 +61,5 @@ Un modèle de données est conforme quand chacun de ses champs emploie la forme 
 |Version |Date |Changement
 |0.1.0 |2026-11-04 |Première version.
 |0.1.1 |2026-11-04 |Liens vers les normes externes et références ajoutées.
+|0.2.0 |Non publiée |Ajout de la partie sur les définitions communes.
 |===
