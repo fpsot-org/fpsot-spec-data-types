@@ -1,13 +1,13 @@
 = FPSOT data types specification
 
-Rules for how FPSOT systems store and exchange data: text, dates and times, durations, time zones, numbers, money, identifiers, booleans, code values and coordinates.
+Rules for how FPSOT systems store and exchange data: text, dates and times, durations, time zones, numbers, money, identifiers, booleans, code values and coordinates, plus the small definitions that several FPSOT models share.
 Each type has one JSON form and one LinkML type.
 Version 0.1 is a draft.
 
 == Implement this spec
 
 Read the normative text in `spec/en/` or `spec/fr/`.
-Each requirement has an ID from `DAT-001` to `DAT-082`.
+Each requirement has an ID from `DAT-001` to `DAT-098`.
 Import the LinkML types in `model/data-types.yaml` into your own model, and give each field the matching type.
 
 == Adopt this spec

@@ -26,6 +26,19 @@ jobs:
     with:
       prefix: ${{ needs.prefix.outputs.value }}
       doc-rules: true
+  model:
+    # Validates every example of model/examples/valid/ and refuses every one of
+    # model/examples/invalid/ against model/data-types.yaml, so that a change of a shared
+    # definition (DAT-090 to DAT-098) fails here before the other models copy it.
+    # The action installs LinkML from one hash-pinned lock and sets
+    # FPSOT_EXAMPLE_TOOLS=required, so a missing tool fails the job. A required check of the
+    # main branch once the ruleset lists it.
+    if: github.ref_type != 'tag'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: fpsot-org/GitHub-Actions/.github/actions/setup-example-tools@v0
+      - run: bash model/test-model.sh
   diagrams:
     if: github.ref_type != 'tag'
     uses: fpsot-org/GitHub-Actions/.github/workflows/diagrams.yml@v0

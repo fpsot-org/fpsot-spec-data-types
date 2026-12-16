@@ -50,3 +50,11 @@ Each line keeps the strength of its rule: "must" and "must not" are MUST and MUS
 ## Coordinates
 
 - Coordinates must be WGS 84 decimal degrees, longitude first (DAT-080). Shapes must be GeoJSON geometry, with no `crs` member (DAT-081). A coordinate should not have more than six decimal places (DAT-082).
+
+## Shared definitions
+
+- A model must import the shared definitions from `model/data-types.yaml` and must not define its own copy under the same name (DAT-090).
+- A jurisdiction code must be ISO 3166-1 or ISO 3166-2 in capitals, such as `CA-QC` (DAT-091). The identifier of a person or a workload must be an opaque string of 1 to 255 characters without white space, never a name, an email address or a number that identifies a person (DAT-092).
+- A version number must be `MAJOR.MINOR.PATCH` of Semantic Versioning 2.0.0, without `v` (DAT-093). A SHA-256 digest must be 64 lower-case hexadecimal digits (DAT-094). A day of the year without a year must be `--MM-DD` (DAT-095). A language tag must follow BCP 47 (DAT-096).
+- A profile source must have a code, a title and `verification` (`read` or `to-be-verified`); it may give `url`, `version`, `date` and `archive` (DAT-097). A legal source must give a stable URI; it may give `citation` and `otherLanguageUris` (DAT-098).
+- `VisibilityClass` carries the codes `public`, `parties`, `agency` and `restricted` that REG-070 defines. `Any` holds any JSON value, only where the type depends on another field.

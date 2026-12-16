@@ -7,7 +7,7 @@ It also covers numbers and money, identifiers, code values and coordinates.
 Each type has one {abbr-json-first} form and one LinkML type.
 Two systems that follow it can then read each other's data without a conversion table.
 
-The rules come in nine parts.
+The rules come in ten parts.
 
 * xref:text.adoc[Text] sets the character encoding and the form of multilingual text.
 * xref:dates.adoc[Dates and times] sets the form of instants, dates, local times and times of day.
@@ -18,6 +18,7 @@ The rules come in nine parts.
 * xref:identifiers.adoc[Identifiers] sets the form of new identifiers and how to keep identifiers from other bodies.
 * xref:codes.adoc[Booleans and code values] sets the form of yes-or-no values and of values from a fixed list.
 * xref:geography.adoc[Coordinates] sets the form of points and shapes on the Earth.
+* xref:shared-definitions.adoc[Shared definitions] gives one home to the small types, code lists and classes that several {abbr-fpsot} models share.
 
 == Related specifications
 
@@ -60,4 +61,5 @@ A data model conforms when every field it defines uses the form that this specif
 |Version |Date |Change
 |0.1.0 |2026-11-04 |First version.
 |0.1.1 |2026-11-04 |Linked outside standards and added references.
+|0.2.0 |2026-12-16 |Added the shared definitions part.
 |===
