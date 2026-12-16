@@ -12,8 +12,9 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - The model `model/data-types.yaml`, now version 0.2.0, adds the types `JurisdictionCode`, `OpaqueId`, `SemanticVersion`, `Sha256Digest`, `MonthDay` and `LanguageTag`, the enumerations `Verification` and `VisibilityClass`, and the classes `Any`, `ProfileSource` and `LegalSource`. The patterns and values are those of the copies in the registry, decisions, fees, applications, case and data models specifications.
 - `ProfileSource` takes the registry shape, with `version` optional. Where the copies differed, it takes the least restrictive form: `url` is optional, as in the fees copy (the registry and applications copies required it), and `date` is any non-empty string, as in the registry copy (the fees and applications copies required a calendar date).
 - `LegalSource` joins the two copies: `uri` is required, `citation` (registry) and `otherLanguageUris` (decisions) are optional.
-- `VisibilityClass` carries the four codes of REG-070, which still defines them.
+- `VisibilityClass` carries only the four codes of REG-070, with no meaning of its own; an informative sentence points at REG-070, which still defines them. `AGENTS.md` records this pointer as the one exception to the layer rule.
 - One valid example uses every shared definition, and nine broken copies each fail on one of them.
+- A `model` job in the continuous integration runs `model/test-model.sh` with the tools of the hash-pinned lock of `fpsot-org/GitHub-Actions`, so a change of a shared definition that breaks an example fails before other models copy it. The script now stops at once, with that reason, when `linkml-validate` is missing.
 
 ## [0.1.2] - 2026-11-07
 
