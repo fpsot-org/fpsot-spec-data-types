@@ -61,5 +61,5 @@ Un modèle de données est conforme quand chacun de ses champs emploie la forme 
 |Version |Date |Changement
 |0.1.0 |2026-11-04 |Première version.
 |0.1.1 |2026-11-04 |Liens vers les normes externes et références ajoutées.
-|0.2.0 |Non publiée |Ajout de la partie sur les définitions communes.
+|0.2.0 |2026-12-16 |Ajout de la partie sur les définitions communes.
 |===

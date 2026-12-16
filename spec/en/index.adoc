@@ -61,5 +61,5 @@ A data model conforms when every field it defines uses the form that this specif
 |Version |Date |Change
 |0.1.0 |2026-11-04 |First version.
 |0.1.1 |2026-11-04 |Linked outside standards and added references.
-|0.2.0 |Unreleased |Added the shared definitions part.
+|0.2.0 |2026-12-16 |Added the shared definitions part.
 |===

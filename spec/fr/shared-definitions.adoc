@@ -116,5 +116,5 @@ Le dossier `model/examples/invalid/` contient une copie fautive de chacune.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Changement
-|0.2.0 |Non publiée |Première version.
+|0.2.0 |2026-12-16 |Première version.
 |===

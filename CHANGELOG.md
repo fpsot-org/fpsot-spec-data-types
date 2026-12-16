@@ -6,6 +6,8 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-16
+
 ### Added
 
 - Shared definitions DAT-090 to DAT-098, on a new page in English and French: one home for the small types, code lists and classes that several FPSOT models copied until now. DAT-090 asks each model to import them and to keep no copy of its own.
@@ -50,7 +52,8 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - Comparison data for eight topics, with Canada and Québec rows.
 - How-to guide on modelling a record with these types.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/fpsot-org/fpsot-spec-data-types/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-data-types/releases/tag/v0.1.0
